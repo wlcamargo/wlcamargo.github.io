@@ -306,6 +306,11 @@ const SITE_CONFIG = {
       name: "Claude Certified Architect - Professional",
       image: "assets/images/badges/claude-certified-architect-professional.png?v=1",
       url:   "https://www.credly.com/badges/e340becd-bbf8-4f10-98d6-26cd9a25fb24"
+    },
+    {
+      name: "Claude Certified Developer - Foundations",
+      image: "assets/images/badges/claude-certified-developer-foundations.png?v=1",
+      url:   "https://www.credly.com/badges/fbb170d2-59cd-47bd-956a-86624dc6698a"
     }
   ]
 };
