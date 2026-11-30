@@ -308,6 +308,17 @@ main {
   gap: 12px;
 }
 
+.about-skills {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: var(--text);
+  line-height: 1.55;
+}
+.about-skills li::marker { color: #22c55e; }
+
 .about-item {
   display: flex;
   align-items: flex-start;

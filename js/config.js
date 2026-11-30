@@ -18,14 +18,32 @@ const SITE_CONFIG = {
 
   // Conteúdo da página About (editável)
   about: {
-    intro: "I am a Data Engineer professional with more than 6 years of experience in the data area, with the ability to plan and develop a data product from start to finish, applying the best market practices.",
-    journey: "In 2019, I began working with Power BI and SQL Server, transitioning Excel reports into Business Intelligence (BI) solutions. In 2020 I became a BI Analyst focused on building strategic, tactical and operational dashboards. In 2022 I moved into the big data world — the modern data stack and its technologies are my main focus of learning and evolution today.",
-    bulletsTitle: "What I Bring to the Table:",
+    intro: "I am a Data Engineer professional with experience in the data area, with the ability to plan and develop a data product from start to finish, applying the best market practices.",
+    bulletsTitle: "Main Attributions:",
     bullets: [
-      "6+ years of professional experience in the data field",
-      "Strong skills in Python, SQL, Spark, and the modern data stack",
-      "Hands-on with Azure, Microsoft Fabric, Databricks, and Airflow",
-      "End-to-end delivery: from data ingestion to BI and analytics"
+      "Experience in various segments (health, retail, logistics, banking and telecommunications)",
+      "Experience in business in different countries, such as: Brazil, Portugal, Spain, Angola and Mozambique",
+      "Good practices for controlling large volumes of data",
+      "Construction of data contracts and automated tests to ensure data quality",
+      "Construction and administration of data warehouse, data lake and lakehouse"
+    ],
+    skillsTitle: "Core Skills and Technologies:",
+    skills: [
+      { label: "Data Processing",    value: "Python, Spark and dbt" },
+      { label: "Data Platform",      value: "Databricks and Fabric" },
+      { label: "Data Orchestration", value: "Airflow" },
+      { label: "Storage",            value: "S3" },
+      { label: "Cloud Platforms",    value: "AWS and Azure" },
+      { label: "Version Control",    value: "GitHub and GitLab" },
+      { label: "Operating Systems",  value: "Linux, Windows, Docker and Kubernetes" },
+      { label: "Data Quality",       value: "Soda" },
+      { label: "CI/CD",              value: "GitLab, GitHub Actions and Jenkins" },
+      { label: "Testing",            value: "Pytest" },
+      { label: "Documentation",      value: "MkDocs and Confluence" },
+      { label: "Data Catalog",       value: "OpenMetadata, Unity Catalog and Collibra" },
+      { label: "Observability",      value: "Grafana, Prometheus, Loki, Tempo and OpenTelemetry" },
+      { label: "Security",           value: "Vault" },
+      { label: "Dataviz",            value: "Power BI" }
     ],
     cta: "Download Resume"
   },

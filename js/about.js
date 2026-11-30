@@ -11,6 +11,9 @@
         <span>${b}</span>
       </li>
     `).join("");
+    const skills = (a.skills || []).map(s => `
+      <li class="about-skill"><strong>${s.label}:</strong> ${s.value}</li>
+    `).join("");
 
     return `
       <div class="about-photo-wrap">
@@ -22,9 +25,11 @@
           <span class="about-rule"></span>
         </h2>
         <p class="about-intro">${a.intro}</p>
-        <p class="about-intro">${a.journey}</p>
         <h3 class="about-bullets-title">${a.bulletsTitle}</h3>
         <ul class="about-list">${bullets}</ul>
+        ${skills ? `
+        <h3 class="about-bullets-title">${a.skillsTitle}</h3>
+        <ul class="about-skills">${skills}</ul>` : ""}
         <a class="hero-resume about-cta" href="${SITE_CONFIG.resumePath}" download>${a.cta}</a>
       </div>
       <section class="about-location">
@@ -35,8 +40,8 @@
         </h2>
         <div class="about-map">
           <iframe
-            title="Amarante, Porto, Portugal"
-            src="https://www.google.com/maps?q=Amarante,Porto,Portugal&output=embed"
+            title="Av. Fausto Ferreira, Aveiro, Portugal"
+            src="https://www.google.com/maps?q=Av.+Fausto+Ferreira,+Aveiro,+Portugal&output=embed"
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
             allowfullscreen></iframe>
